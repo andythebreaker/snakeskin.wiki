@@ -7,4 +7,4 @@
 
 ## 貼多緊
 
-調整圖三tramsform 00
+調整圖三translate 0 0
